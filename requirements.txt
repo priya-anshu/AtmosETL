@@ -1,0 +1,6 @@
+requests
+pandas
+python-dotenv
+schedule
+pytest
+fpdf2

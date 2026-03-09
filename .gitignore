@@ -1,0 +1,22 @@
+# environment
+.env
+*.env
+
+# secrets
+config.py
+credentials.json
+secrets.json
+
+# logs
+*.log
+
+# database
+*.sqlite3
+
+# python
+__pycache__/
+*.pyc
+
+# virtual env
+venv/
+env/

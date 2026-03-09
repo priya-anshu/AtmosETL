@@ -1,0 +1,2 @@
+city,observed_at,temperature_c,humidity_percent,wind_speed_mps
+"Los Angeles, US",2026-02-15T14:43:47+00:00,10.99,92.0,1.54

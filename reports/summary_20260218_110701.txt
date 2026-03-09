@@ -1,0 +1,8 @@
+AtmosETL Weather Report Summary
+Generated at UTC: 20260218_110701
+
+highest_average_temperature: 3 rows
+trend_30_day: 1 rows
+humidity_correlation: 3 rows
+extreme_weather_detection: 1 rows
+hourly_peak_temperature: 1 rows
